@@ -20,14 +20,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Build the PDF next to every entry that is new or changed
+      - name: Build the PDF for every entry
         run: |
           set -euo pipefail
           shopt -s nullglob
           built=0
           for md in */day-*.md; do
             pdf="${md%.md}.pdf"
-            if [ -f "$pdf" ] && [ "$pdf" -nt "$md" ]; then continue; fi
             base=$(basename "$md" .md)
             python3 tools/build-pdf.py "$md" "/tmp/$base.html" > /dev/null
             node tools/print-pdf.mjs "/tmp/$base.html" "$pdf" "ai-learning-log / $base"
