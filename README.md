@@ -8,7 +8,6 @@ This is not a collection of copied material. Every entry links to its source, re
 
 | Stage | Folder | What it covers |
 | --- | --- | --- |
-| 0 | `00-computer-basics/` | how a computer and an operating system work, files, the terminal, Python and editor setup |
 | 1 | `01-python/` | Python from zero: syntax, data structures, functions, OOP, files |
 | 2 | `02-math/` | linear algebra, calculus, probability and statistics for ML |
 | 3 | `03-data-analysis/` | NumPy, pandas, SQL, exploratory analysis, visualisation |
@@ -46,4 +45,4 @@ Each day is one file, `day-NN-<topic>.md`, inside its stage folder:
 
 | Day | Date | Stage | Topic | File |
 | --- | --- | --- | --- | --- |
-| 1 | 2026-12-10 | 0 | How a program runs: Python, the terminal, the first script | [day 1](00-computer-basics/day-01-how-a-program-runs.md) |
+| 1 | 2026-12-10 | 1 | Running Python and the first script | [day 1](01-python/day-01-running-python.md) |
