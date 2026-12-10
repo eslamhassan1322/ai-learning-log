@@ -1,8 +1,6 @@
 # AI learning log
 
-A daily log of what I am learning on the way to AI engineering: one reference a day, chosen from the strongest material there is on the topic (a book, a full course, or a paper), summarised in my own words, with one small exercise I solve myself.
-
-This is not a collection of copied material. Every entry links to its source, records what I understood in my own words, and ends with an exercise whose answer I write. A thin entry means I had not understood the source yet, not that the source was thin.
+ai-learning-log: one entry a day across nine stages, from Python to deployment. Each entry is a prepared reference note: the source, a plain-English summary, the key ideas and the usual pitfalls, then an exercise. My own takeaways and answers go in as I work through it.
 
 ## How it is organised
 
