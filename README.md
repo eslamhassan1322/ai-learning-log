@@ -1,6 +1,6 @@
 # AI learning log
 
-ai-learning-log: one entry a day across nine stages, from Python to deployment. Each entry is a prepared reference note: the source, a plain-English summary, the key ideas and the usual pitfalls, then an exercise. My own takeaways and answers go in as I work through it.
+ai-learning-log: one entry a day across nine stages, from Python to deployment. Each entry is a research summary of one topic: I read across the strongest sources for it, then write the plain-English synthesis, the key ideas, the usual pitfalls and one exercise, with a Sources section listing what it came from. My own takeaways and answers go in as I work through it.
 
 ## How it is organised
 
@@ -18,12 +18,12 @@ ai-learning-log: one entry a day across nine stages, from Python to deployment. 
 
 ## The shape of one entry
 
-Each day is one file, `day-NN-<topic>.md`, inside its stage folder:
+Each day is one markdown file, `day-NN-<topic>.md`, inside its stage folder, with a designed PDF of the same entry next to it (`day-NN-<topic>.pdf`):
 
 ```
 # <topic>
 
-**Source:** <book, course or paper, with a link>
+**Source:** <the main reference, with a link>
 **Time spent:** <hours>
 
 ## What it says
@@ -43,11 +43,14 @@ Each day is one file, `day-NN-<topic>.md`, inside its stage folder:
 
 ## My answer
 <my own solution, code or reasoning>
+
+## Sources
+<everything I read for this entry, with links>
 ```
 
 ## Log
 
-| Day | Date | Stage | Topic | File |
+| Day | Date | Stage | Topic | Files |
 | --- | --- | --- | --- | --- |
-| 1 | 2026-12-10 | 1 | Running Python and the first script | [day 1](01-python/day-01-running-python.md) |
-| 2 | 2026-12-10 | 1 | Making the program decide and repeat: if, while and for | [day 2](01-python/day-02-control-flow.md) |
+| 1 | 2026-12-10 | 1 | Running Python and the first script | [md](01-python/day-01-running-python.md) · [pdf](01-python/day-01-running-python.pdf) |
+| 2 | 2026-12-10 | 1 | Making the program decide and repeat: if, while and for | [md](01-python/day-02-control-flow.md) · [pdf](01-python/day-02-control-flow.pdf) |
