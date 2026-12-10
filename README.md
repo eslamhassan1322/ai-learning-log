@@ -31,6 +31,12 @@ Each day is one file, `day-NN-<topic>.md`, inside its stage folder:
 ## What it says
 <the ideas, in my own words>
 
+## Key ideas
+<the few points worth remembering>
+
+## What usually trips people up
+<the mistakes and confusions this topic is known for>
+
 ## What I did not understand
 <open questions>
 
@@ -46,3 +52,4 @@ Each day is one file, `day-NN-<topic>.md`, inside its stage folder:
 | Day | Date | Stage | Topic | File |
 | --- | --- | --- | --- | --- |
 | 1 | 2026-12-10 | 1 | Running Python and the first script | [day 1](01-python/day-01-running-python.md) |
+| 2 | 2026-12-10 | 1 | Making the program decide and repeat: if, while and for | [day 2](01-python/day-02-control-flow.md) |
