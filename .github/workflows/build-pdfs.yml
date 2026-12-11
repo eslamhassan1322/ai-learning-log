@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -34,13 +36,15 @@ jobs:
             echo "built $pdf"
           done
           echo "PDFs built: $built"
-      - name: Commit the PDFs
+      - name: Update the README log table
+        run: python3 tools/update-index.py
+      - name: Commit the PDFs and the index
         run: |
           set -euo pipefail
           git config user.name "learning-log bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git commit -m "pdf: rebuild entry PDFs"
+          git commit -m "pdf and index: rebuild entry PDFs and the log table"
           git pull --rebase origin main
           git push
