@@ -55,3 +55,4 @@ Each day is one markdown file, `day-NN-<topic>.md`, inside its stage folder, wit
 | 1 | 2026-12-10 | 1 | Running Python and the first script | [md](01-python/day-01-running-python.md) · [pdf](01-python/day-01-running-python.pdf) |
 | 2 | 2026-12-10 | 1 | Making the program decide and repeat: if, while and for | [md](01-python/day-02-control-flow.md) · [pdf](01-python/day-02-control-flow.pdf) |
 | 3 | 2026-12-11 | 1 | Writing your first functions | [md](01-python/day-03-functions.md) · [pdf](01-python/day-03-functions.pdf) |
+| 4 | 2026-12-12 | 1 | Lists and tuples: many values in one place | [md](01-python/day-04-lists-and-tuples.md) |
